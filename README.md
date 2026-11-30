@@ -1,9 +1,3 @@
-<div align="center">
-
-<a href="https://github.com/rtynbirf/singulyar-llm"><img src="banner.png" width="100%" alt="singulyar-llm — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
-
-</div>
-
 <!--ФОРЖ:МУЗА:НАЧАЛО-->
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/rtynbirf/singulyar-llm@main/repo-muse.svg" width="100%" alt="Муза singulyar-llm: мастерская ПРОФИЛЬ-СОЗВЕЗДИЕ, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
@@ -19,8 +13,20 @@
 
 | ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
 |---:|---:|---:|---|---:|
-| 50 | 8 | 99 | 2026-11-28 | 1 |
+| 55 | 11 | 112 | 2026-11-30 | 1 |
 <!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
+# singulyar-llm
+
+<div align="center">
+
+<a href="https://github.com/rtynbirf/singulyar-llm"><img src="banner.png" width="100%" alt="singulyar-llm — штандарт мастерской в каноне ORNAMENTAL MYTHO-REALISM"></a>
+
+</div>
+
+
+
+
 
 # singulyar-llm
 
